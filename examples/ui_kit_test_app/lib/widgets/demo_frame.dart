@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ui_kit/ui_kit.dart';
+import 'package:mystery_ui_kit/ui_kit.dart';
 
 /// Shared chrome around a component demo.
 class DemoFrame extends StatelessWidget {

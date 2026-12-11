@@ -1,5 +1,5 @@
 import 'package:flutter/material.dart';
-import 'package:ui_kit/ui_kit.dart';
+import 'package:mystery_ui_kit/ui_kit.dart';
 
 /// Shared app state for mode, theme, and search.
 class TestAppState extends ChangeNotifier {

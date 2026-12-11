@@ -8,7 +8,7 @@ flutter run
 ```
 
 ```dart
-import 'package:ui_kit/ui_kit.dart';
+import 'package:mystery_ui_kit/ui_kit.dart';
 
 UIKitApp(
   config: const UIKitConfig(

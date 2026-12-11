@@ -2,7 +2,7 @@
 library;
 
 import 'package:flutter/material.dart';
-import 'package:ui_kit/ui_kit.dart';
+import 'package:mystery_ui_kit/ui_kit.dart';
 
 /// Capability / renderer inspector page.
 class UIKitCapabilityExplorer extends StatelessWidget {

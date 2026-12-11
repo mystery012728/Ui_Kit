@@ -12,16 +12,8 @@ dependencies:
   flutter:
     sdk: flutter
   cupertino_icons: ^1.0.8
-  ui_kit:
+  mystery_ui_kit:
     path: ../../packages/ui_kit
-  ui_kit_platform_interface:
-    path: ../../packages/ui_kit_platform_interface
-  ui_kit_ios:
-    path: ../../packages/ui_kit_ios
-  ui_kit_android:
-    path: ../../packages/ui_kit_android
-  ui_kit_macos:
-    path: ../../packages/ui_kit_macos
   ui_kit_devtools:
     path: ../../packages/ui_kit_devtools
 

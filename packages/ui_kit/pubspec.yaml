@@ -1,15 +1,9 @@
-name: ui_kit
-description: >
-  Free open-source native-adaptive Flutter UI framework.
-  One API. Native by design. Unlimited creative freedom.
-  Three modes: native, automatic, custom — with genuine iOS/Android hosts
-  for supported presentation APIs.
-version: 0.1.0
-# Remove publish_to when ready for the first pub.dev release.
-publish_to: none
-homepage: https://github.com/uikit/ui_kit
-repository: https://github.com/uikit/ui_kit
-issue_tracker: https://github.com/uikit/ui_kit/issues
+name: mystery_ui_kit
+description: Native-adaptive Flutter UI kit with genuine iOS, Android, and macOS hosts. One API — native, automatic, or custom.
+version: 0.2.2
+homepage: https://github.com/mystery012728/Ui_Kit
+repository: https://github.com/mystery012728/Ui_Kit/tree/main/packages/ui_kit
+issue_tracker: https://github.com/mystery012728/Ui_Kit/issues
 topics:
   - flutter
   - ui
@@ -22,16 +16,11 @@ environment:
   flutter: ">=3.22.0"
 
 dependencies:
+  cupertino_ui: ^1.0.2
   flutter:
     sdk: flutter
-  ui_kit_platform_interface:
-    path: ../ui_kit_platform_interface
-  ui_kit_ios:
-    path: ../ui_kit_ios
-  ui_kit_android:
-    path: ../ui_kit_android
-  ui_kit_macos:
-    path: ../ui_kit_macos
+  material_ui: ^1.2.0
+  plugin_platform_interface: ^2.1.8
 
 dev_dependencies:
   flutter_test:
@@ -42,8 +31,9 @@ flutter:
   plugin:
     platforms:
       ios:
-        default_package: ui_kit_ios
+        pluginClass: UiKitIosPlugin
       android:
-        default_package: ui_kit_android
+        package: com.uikit.ui_kit_android
+        pluginClass: UiKitAndroidPlugin
       macos:
-        default_package: ui_kit_macos
+        pluginClass: UiKitMacosPlugin

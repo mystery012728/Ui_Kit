@@ -1,4 +1,4 @@
-import 'package:ui_kit_platform_interface/ui_kit_platform_interface.dart';
+import 'package:mystery_ui_kit/src/platform_interface/ui_kit_platform_interface.dart';
 
 /// Public facade over the native host bridge.
 class UIKitNative {

@@ -1,11 +1,11 @@
 import 'dart:io';
 
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:flutter/services.dart';
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ui_kit/src/native/ui_kit_native_view_types.dart';
-import 'package:ui_kit/ui_kit.dart';
+import 'package:mystery_ui_kit/src/native/ui_kit_native_view_types.dart';
+import 'package:mystery_ui_kit/ui_kit.dart';
 
 /// Records platform-view creation and per-view channel traffic so the iOS
 /// native path can run under `flutter test`.
@@ -71,7 +71,7 @@ Widget _wrap(Widget child) => UIKitApp(
 void main() {
   test('every Dart native view type is registered by the iOS plugin', () {
     final swift = File(
-      '../ui_kit_ios/ios/ui_kit_ios/Sources/ui_kit_ios/UiKitIosPlugin.swift',
+      'ios/mystery_ui_kit/Sources/mystery_ui_kit/UiKitIosPlugin.swift',
     ).readAsStringSync();
     const types = <String>[
       UIKitNativeViewTypes.button,
@@ -97,7 +97,7 @@ void main() {
       expect(swift, contains('"$type"'), reason: type);
     }
     final presenter = File(
-      '../ui_kit_ios/ios/ui_kit_ios/Sources/ui_kit_ios/UIKitNativePresenter.swift',
+      'ios/mystery_ui_kit/Sources/mystery_ui_kit/UIKitNativePresenter.swift',
     ).readAsStringSync();
     expect(presenter, contains('"${UIKitNativeViewTypes.presenterChannel}"'));
   });

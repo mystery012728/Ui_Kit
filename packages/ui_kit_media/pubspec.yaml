@@ -2,7 +2,7 @@ name: ui_kit_media
 description: Optional media / photo / camera integrations for UI_KIT.
 version: 0.1.0
 publish_to: none
-homepage: https://github.com/uikit/ui_kit
+homepage: https://github.com/mystery012728/Ui_Kit
 
 environment:
   sdk: ^3.8.0
@@ -11,8 +11,8 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  ui_kit_platform_interface:
-    path: ../ui_kit_platform_interface
+  mystery_ui_kit:
+    path: ../ui_kit
 
 dev_dependencies:
   flutter_test:

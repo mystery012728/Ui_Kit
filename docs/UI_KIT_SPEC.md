@@ -849,7 +849,7 @@ Use one consistent prefix and naming convention. Proposed package
 import:
 
 ``` dart
-import 'package:ui_kit/ui_kit.dart';
+import 'package:mystery_ui_kit/ui_kit.dart';
 ```
 
 Potential API:

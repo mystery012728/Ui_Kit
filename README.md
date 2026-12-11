@@ -25,6 +25,17 @@ Liquid Glass is reported **only** when the OS supports it (iOS 26+). Flutter blu
 
 See [docs/native_backends.md](docs/native_backends.md).
 
+## Install (pub.dev)
+
+```yaml
+dependencies:
+  mystery_ui_kit: ^0.2.0
+```
+
+```dart
+import 'package:mystery_ui_kit/mystery_ui_kit.dart';
+```
+
 ## Quick start
 
 ```bash
@@ -33,7 +44,7 @@ flutter run
 ```
 
 ```dart
-import 'package:ui_kit/ui_kit.dart';
+import 'package:mystery_ui_kit/mystery_ui_kit.dart';
 
 UIKitApp(
   config: const UIKitConfig(renderingMode: UIKitRenderingMode.automatic),
@@ -43,10 +54,11 @@ UIKitApp(
 
 ## Packages
 
-- `ui_kit` — Dart API + adaptive catalogue
-- `ui_kit_platform_interface` — typed native contract
-- `ui_kit_ios` / `ui_kit_android` / `ui_kit_macos` — native hosts
-- Optional: media, maps, auth, store, notifications, devtools
+Published on pub.dev as **one package**:
+
+- `mystery_ui_kit` — Dart API + adaptive catalogue + iOS / Android / macOS native hosts
+
+Optional (local / not published yet): media, maps, auth, store, notifications, devtools
 
 ## Agent handoff
 

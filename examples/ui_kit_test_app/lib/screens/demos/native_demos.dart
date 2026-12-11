@@ -1,7 +1,6 @@
 import 'package:flutter/foundation.dart';
 import 'package:flutter/material.dart';
-import 'package:ui_kit/ui_kit.dart';
-import 'package:ui_kit_platform_interface/ui_kit_platform_interface.dart';
+import 'package:mystery_ui_kit/ui_kit.dart';
 
 import '../../widgets/demo_frame.dart';
 

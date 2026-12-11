@@ -1,5 +1,5 @@
 name: ui_kit
-repository: https://github.com/uikit/ui_kit
+repository: https://github.com/mystery012728/Ui_Kit
 
 packages:
   - packages/**

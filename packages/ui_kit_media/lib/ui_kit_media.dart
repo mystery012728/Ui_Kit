@@ -5,7 +5,7 @@
 library;
 
 import 'package:flutter/foundation.dart';
-import 'package:ui_kit_platform_interface/ui_kit_platform_interface.dart';
+import 'package:mystery_ui_kit/mystery_ui_kit.dart';
 
 /// Media picking facade (permission + OS picker required on device).
 class UIKitMedia {

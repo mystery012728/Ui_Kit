@@ -7,10 +7,10 @@ import 'package:pigeon/pigeon.dart';
 
 @ConfigurePigeon(
   PigeonOptions(
-    dartOut: 'packages/ui_kit_platform_interface/lib/src/pigeon/ui_kit_native_api.g.dart',
-    swiftOut: 'packages/ui_kit_ios/ios/ui_kit_ios/Sources/ui_kit_ios/UIKitNativeApi.g.swift',
+    dartOut: 'packages/ui_kit/lib/src/platform_interface/pigeon/ui_kit_native_api.g.dart',
+    swiftOut: 'packages/ui_kit/ios/mystery_ui_kit/Sources/mystery_ui_kit/UIKitNativeApi.g.swift',
     kotlinOut:
-        'packages/ui_kit_android/android/src/main/kotlin/com/uikit/ui_kit_android/UIKitNativeApi.g.kt',
+        'packages/ui_kit/android/src/main/kotlin/com/uikit/ui_kit_android/UIKitNativeApi.g.kt',
     kotlinOptions: KotlinOptions(package: 'com.uikit.ui_kit_android'),
     copyrightHeader: 'pigeons/copyright.txt',
   ),

@@ -11,7 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  ui_kit:
+  mystery_ui_kit:
     path: ../ui_kit
 
 dev_dependencies:

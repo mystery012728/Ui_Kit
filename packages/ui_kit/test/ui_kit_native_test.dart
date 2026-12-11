@@ -1,6 +1,6 @@
 import 'package:flutter_test/flutter_test.dart';
-import 'package:ui_kit/ui_kit.dart';
-import 'package:ui_kit_platform_interface/ui_kit_platform_interface.dart';
+import 'package:mystery_ui_kit/ui_kit.dart';
+import 'package:mystery_ui_kit/src/platform_interface/ui_kit_platform_interface.dart';
 
 class _FakeNative extends UIKitNativePlatform {
   @override

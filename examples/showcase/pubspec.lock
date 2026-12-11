@@ -131,6 +131,13 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "1.18.0"
+  mystery_ui_kit:
+    dependency: "direct main"
+    description:
+      path: "../../packages/ui_kit"
+      relative: true
+    source: path
+    version: "0.2.0"
   path:
     dependency: transitive
     description:
@@ -200,41 +207,6 @@ packages:
       url: "https://pub.dev"
     source: hosted
     version: "0.7.11"
-  ui_kit:
-    dependency: "direct main"
-    description:
-      path: "../../packages/ui_kit"
-      relative: true
-    source: path
-    version: "0.1.0"
-  ui_kit_android:
-    dependency: transitive
-    description:
-      path: "../../packages/ui_kit_android"
-      relative: true
-    source: path
-    version: "0.1.0"
-  ui_kit_ios:
-    dependency: transitive
-    description:
-      path: "../../packages/ui_kit_ios"
-      relative: true
-    source: path
-    version: "0.1.0"
-  ui_kit_macos:
-    dependency: transitive
-    description:
-      path: "../../packages/ui_kit_macos"
-      relative: true
-    source: path
-    version: "0.1.0"
-  ui_kit_platform_interface:
-    dependency: transitive
-    description:
-      path: "../../packages/ui_kit_platform_interface"
-      relative: true
-    source: path
-    version: "0.1.0"
   vector_math:
     dependency: transitive
     description:
@@ -253,4 +225,4 @@ packages:
     version: "15.4.0"
 sdks:
   dart: ">=3.10.0-0 <4.0.0"
-  flutter: ">=3.22.0"
+  flutter: ">=3.18.0-18.0.pre.54"

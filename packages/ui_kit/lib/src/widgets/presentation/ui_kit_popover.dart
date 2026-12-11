@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 import '../../config/ui_kit_rendering_mode.dart';
 import '../../native/ui_kit_native_presenter.dart';

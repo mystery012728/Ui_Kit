@@ -1,6 +1,6 @@
-import 'package:flutter/cupertino.dart';
-import 'package:flutter/material.dart';
-import 'package:ui_kit_platform_interface/ui_kit_platform_interface.dart';
+import 'package:cupertino_ui/cupertino_ui.dart';
+import 'package:material_ui/material_ui.dart';
+import 'package:mystery_ui_kit/src/platform_interface/ui_kit_platform_interface.dart';
 
 import '../../app/ui_kit_scope.dart';
 import '../../config/ui_kit_rendering_mode.dart';
