@@ -1,0 +1,20 @@
+name: ui_kit_platform_interface
+description: >
+  Platform interface and typed host contracts for UI_KIT native backends.
+version: 0.1.0
+homepage: https://github.com/uikit/ui_kit
+repository: https://github.com/uikit/ui_kit
+
+environment:
+  sdk: ^3.8.0
+  flutter: ">=3.22.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  plugin_platform_interface: ^2.1.8
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0

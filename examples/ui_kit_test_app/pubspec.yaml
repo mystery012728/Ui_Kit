@@ -1,0 +1,34 @@
+name: ui_kit_test_app
+description: >
+  Comprehensive UI_KIT validation app — every component, three rendering
+  modes, renderer inspector, and native host demos. Not for pub.dev.
+publish_to: 'none'
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.8.0
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  ui_kit:
+    path: ../../packages/ui_kit
+  ui_kit_platform_interface:
+    path: ../../packages/ui_kit_platform_interface
+  ui_kit_ios:
+    path: ../../packages/ui_kit_ios
+  ui_kit_android:
+    path: ../../packages/ui_kit_android
+  ui_kit_macos:
+    path: ../../packages/ui_kit_macos
+  ui_kit_devtools:
+    path: ../../packages/ui_kit_devtools
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+
+flutter:
+  uses-material-design: true

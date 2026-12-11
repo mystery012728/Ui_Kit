@@ -1,0 +1,2 @@
+Copyright (c) UI_KIT contributors.
+SPDX-License-Identifier: MIT

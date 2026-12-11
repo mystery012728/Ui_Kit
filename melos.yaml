@@ -1,0 +1,17 @@
+name: ui_kit
+repository: https://github.com/uikit/ui_kit
+
+packages:
+  - packages/**
+  - examples/**
+
+command:
+  bootstrap:
+    runPubGetInParallel: true
+  clean:
+    hooks:
+      post: melos exec -- flutter clean
+
+ide:
+  intellij:
+    enabled: true
